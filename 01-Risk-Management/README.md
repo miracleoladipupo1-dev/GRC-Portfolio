@@ -6,6 +6,7 @@ This project presents a complete risk management cycle for a growing SaaS FinTec
 ## Included Files
 - [`SaaS_Enterprise_Risk_Register.xlsx`](./SaaS_Enterprise_Risk_Register.xlsx): Interactive Risk Register containing inherent/residual risk formulas, likelihood/impact scoring metrics, and conditional heat mapping.
 - [`SaaS_Risk_Assessment_Report.pdf`](./SaaS_Risk_Assessment_Report.pdf): Executive summary detailing business constraints, framework mapping (NIST CSF 2.0 / ISO 27001), trade-off analyses, and residual risk acceptance justification.
+- ![SaaS Risk Register Preview](./risk_register_preview.png)
 
 ## Key Highlights & Governance Framework
 - **Methodology**: 5x5 Likelihood vs. Impact Risk Matrix.
